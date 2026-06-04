@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priyanshi Verma — Chemistry · Research · Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="cursor-outer" id="cursorOuter"></div>
+  <div class="cursor-inner" id="cursorInner"></div>
+
+  <div class="loader" id="loader">
+    <canvas id="loaderCanvas"></canvas>
+    <div class="loader-content">
+      <div class="loader-logo">PV</div>
+      <div class="loader-bar-wrap"><div class="loader-bar" id="loaderBar"></div></div>
+      <div class="loader-label" id="loaderLabel">Initialising lab…</div>
+    </div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">PV<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#hero"       class="nav-link" data-section="hero">Home</a></li>
+      <li><a href="#about"      class="nav-link" data-section="about">About</a></li>
+      <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+      <li><a href="#contact"    class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+    <div class="nav-status"><span class="blink"></span>Available · 2025</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div id="particles-js"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow reveal-line">
+        <span class="tag-bracket">[</span>
+        Integrated MSc · DTU
+        <span class="tag-bracket">]</span>
+      </div>
+      <h1 class="hero-name">
+        <span class="name-line" data-line="0">PRIYANSHI</span>
+        <span class="name-line accent" data-line="1">VERMA</span>
+      </h1>
+      <p class="hero-sub reveal-line">
+        Chemistry&nbsp;&nbsp;·&nbsp;&nbsp;Research&nbsp;&nbsp;·&nbsp;&nbsp;Sensors&nbsp;&nbsp;·&nbsp;&nbsp;Innovation
+      </p>  
+      <div class="hero-cta reveal-line">
+        <a href="#experience" class="btn-primary magnetic">
+          <span>See My Work</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn-ghost magnetic">Get in Touch</a>
+      </div>
+      <div class="hero-badge">
+        <svg viewBox="0 0 80 80" class="badge-ring">
+          <circle cx="40" cy="40" r="36" stroke-dasharray="226" stroke-dashoffset="0"/>
+        </svg>
+        <span class="badge-icon">⚗</span>
+      </div>
+    </div>
+    <div class="scroll-cue">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="section-label reveal-tag">[01] — WHO I AM</div>
+    <div class="about-grid">
+      <div class="about-statement">
+        <h2 class="about-heading split-text">
+          Where<br/><em>Chemistry</em><br/>meets<br/><em>Technology.</em>
+        </h2>
+        <div class="about-glyph">O₂</div>
+      </div>
+      <div class="about-body">
+        <p class="about-bio">
+          I'm Priyanshi — an Applied Chemistry student at
+          <strong>Delhi Technological University</strong> with a strong interest in
+          Research &amp; Development, scientific innovation, and interdisciplinary
+          problem-solving.
+        </p>
+        <p class="about-bio">
+          Actively involved in technical and research-oriented activities, I'm
+          seeking opportunities to gain practical research experience and contribute
+          to meaningful scientific projects at the edge of chemistry and technology.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num" data-target="89">0</span>
+            <span class="stat-unit">%</span>
+            <span class="stat-label">Class 12</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-target="86">0</span>
+            <span class="stat-unit">%</span>
+            <span class="stat-label">Class 10</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-target="2">0</span>
+            <span class="stat-unit">+</span>
+            <span class="stat-label">Clubs</span>
+          </div>
+        </div>
+        <div class="skill-chips">
+          <span class="chip">Communication</span>
+          <span class="chip">Teamwork</span>
+          <span class="chip">Problem Solving</span>
+          <span class="chip">Arduino</span>
+          <span class="chip">Sensor Handling</span>
+          <span class="chip">MS PowerPoint</span>
+          <span class="chip">MS Excel</span>
+          <span class="chip">Event Coordination</span>
+          <span class="chip">Lab Skills</span>
+          <span class="chip">R&D</span>
+        </div>
+      </div>
+    </div>
+    <canvas id="moleculeCanvas"></canvas>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience" id="experience">
+    <div class="section-label reveal-tag">[02] — EXPERIENCE</div>
+    <h2 class="projects-heading split-text">My<br/>Journey.</h2>
+    <div class="cards-grid">
+      <div class="card tilt-card" data-index="0">
+        <div class="card-glow"></div>
+        <div class="card-inner">
+          <div class="card-icon">🚀</div>
+          <span class="card-tag">Science Department</span>
+          <h3 class="card-title">INFERNO DTU<br/>Mars Rover Team</h3>
+          <p class="card-desc">Part of the Science Department at INFERNO DTU — the Mars Rover Team of DTU. Working on Arduino &amp; Sensor Integration for rover systems.</p>
+          <div class="card-footer">
+            <span class="card-year">2025 – Now</span>
+          </div>
+        </div>
+      </div>
+      <div class="card tilt-card" data-index="1">
+        <div class="card-glow"></div>
+        <div class="card-inner">
+          <div class="card-icon">🧬</div>
+          <span class="card-tag">Research &amp; Content</span>
+          <h3 class="card-title">BIOSOC DTU<br/>Biotechnology Society</h3>
+          <p class="card-desc">Member of the Official Biotechnology Research Society of DTU. Reading research papers, writing content pieces, and organising Quizzes, Hackathons and Case Competitions.</p>
+          <div class="card-footer">
+            <span class="card-year">2025 – Now</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="blob blob-c1"></div>
+    <div class="blob blob-c2"></div>
+    <div class="section-label reveal-tag">[03] — LET'S CONNECT</div>
+    <div class="contact-inner">
+      <h2 class="contact-heading split-text">Say<br/><em>Hello.</em></h2>
+      <p class="contact-sub">
+        Open to research collaborations, internships, and conversations about science × technology.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:priyanshiverma1307@gmail.com" class="contact-btn magnetic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="18" height="18"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>priyanshiverma1307@gmail.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/priyanshi-verma-467019376" target="_blank" rel="noopener" class="contact-btn ghost magnetic">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          <span>LinkedIn</span><span style="margin-left:auto">→</span>
+        </a>
+        <a href="https://github.com/priyanshiverma13-web" target="_blank" rel="noopener" class="contact-btn ghost magnetic">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          <span>GitHub</span><span style="margin-left:auto">→</span>
+        </a>
+      </div>
+      <div class="contact-availability">
+        <span class="pulse-dot"></span>
+        Available for internships &amp; research roles · 2025
+      </div>
+    </div>
+    <div class="contact-bg-text" aria-hidden="true">HELLO</div>
+  </section>
+
+  <footer class="footer">
+    <span>© 2025 Priyanshi Verma</span>
+    <span>Crafted with chemistry &amp; code ⚗</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
